@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7afb0ea62e8d2433695b1ee95f63a3ba, type: 3}
+  m_Name: RightMoveFront
+  m_EditorClassIdentifier: Assembly-CSharp::LegAnimation
+  sprites:
+  - {fileID: -114106340183484677, guid: 56c9954b26a5a48bea0330a99ab27e4f, type: 3}
+  - {fileID: 4902716868128976536, guid: 663a2e1eb2222454ebbd7c59bd566e7f, type: 3}
+  - {fileID: -6955879603456904877, guid: 6321601e93acf4e76b91488bc7c293ff, type: 3}
+  - {fileID: 4902716868128976536, guid: 663a2e1eb2222454ebbd7c59bd566e7f, type: 3}
+  - {fileID: 154362345056800790, guid: 2a27e7152e44941cd9652552d5bce77f, type: 3}
+  isRandom: 0
+  delayBetweenFrames: 0.15
+  delayVariation: 0.15
